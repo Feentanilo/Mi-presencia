@@ -1,0 +1,4 @@
+*.aar
+*.zip
+build/
+.gradle/

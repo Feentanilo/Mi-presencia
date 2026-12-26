@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(presencia CXX)
+find_package(discord_partner_sdk REQUIRED CONFIG)
+add_library(presencia SHARED presencia.cpp)
+target_link_libraries(presencia discord_partner_sdk::discord_partner_sdk log)
